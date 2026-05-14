@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@font-face {
+  font-family: 'Inter UI';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter UI';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url('../node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter UI';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url('../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter UI';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url('../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2') format('woff2');
+}
+
+:root {
+  --font-heading: 'Poppins', sans-serif;
+  --font-ui: 'Inter UI', 'Inter', sans-serif;
+
+  --color-page-bg: #fff;
+  --color-text: #6b6375;
+  --color-text-strong: #111827;
+  --color-text-muted: #9ca3af;
+  --color-white: #fff;
+  --color-panel-bg: #f9fafb;
+  --color-sidebar-bg: #fbfcff;
+  --color-border: #d9e0ea;
+  --color-table-border: #e2e7ee;
+  --color-divider: #f1f4f8;
+  --color-modal-text: #5d687a;
+  --color-modal-title: #516173;
+  --color-section-title: #a8b2c3;
+  --color-modal-close: #b9c2d0;
+  --color-modal-heading: #242b39;
+  --color-modal-tab: #39465c;
+  --color-primary: #3478ff;
+  --color-selected-bg: #1f73e0;
+  --color-option-hover-bg: #f1f3f6;
+  --color-toggle-off-bg: #c7ced9;
+  --color-table-head-bg: #eef2f7;
+  --color-icon-muted: #9aa7bb;
+  --color-icon-strong: #8b97aa;
+  --color-chevron-muted: #8793a7;
+  --color-brand-blue: #4e83ff;
+  --color-brand-blue-light: #86aaff;
+  --color-settings-button: #172554;
+  --color-tile-bg: #dbeafe;
+  --color-tile-highlight-bg: #a855f7;
+  --color-overlay-soft: rgb(0 0 0 / 10%);
+  --color-backdrop: rgb(255 255 255 / 65%);
+
+
+  --shadow-floating-button: 0 5px 15px 0 rgb(0 0 0 / 25%);
+  --shadow-modal: 0 2px 12px rgb(26 39 60 / 26%);
+
+  --radius-sm: 4px;
+  --radius-round: 9999px;
+
+  --page-x-padding: clamp(20px, 3.125vw, 50px);
+  --tile-gap: clamp(20px, 2.5vw, 30px);
+  --tile-size: min(370px, calc(100vw - (2 * var(--page-x-padding))));
+  --tile-mosaic-gap: clamp(20px, 2.5vw, 30px);
+  --tile-mosaic-size: min(270px, calc(100vw - (2 * var(--page-x-padding))));
+
+  --transition-fast: 300ms ease;
+
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+
+  color: var(--color-text);
+  color-scheme: light;
+  background: var(--color-page-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+}
+
+body.is-modal-open {
+  overflow: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+span,
+h2 {
+  font-family: var(--font-heading);
+}

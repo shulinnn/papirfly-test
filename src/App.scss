@@ -1,0 +1,115 @@
+.app {
+  margin-inline: auto;
+  padding: clamp(48px, 6.3125vw, 101px) var(--page-x-padding);
+
+  .app-header {
+    margin-bottom: clamp(40px, 4vw, 64px);
+    text-align: center;
+  }
+
+  .eyebrow {
+    color: var(--color-text-muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    line-height: 16px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  .title {
+    margin-top: 8px;
+    color: var(--color-text-strong);
+    font-size: 34px;
+    line-height: 42px;
+    text-align: center;
+    font-weight: 600;
+  }
+
+  .tiles-grid {
+    display: grid;
+    gap: var(--tile-gap);
+    justify-content: center;
+    max-width: 100%;
+
+    &.thirds {
+      grid-template-columns: minmax(0, var(--tile-size));
+    }
+
+    &.mosaic {
+      gap: var(--tile-mosaic-gap);
+      grid-auto-flow: dense;
+      grid-auto-rows: var(--tile-mosaic-size);
+      grid-template-columns: repeat(1, var(--tile-mosaic-size));
+    }
+  }
+
+  .settings-button {
+    position: fixed;
+    z-index: 50;
+    bottom: 32px;
+    left: 50%;
+    display: flex;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: var(--radius-round);
+    background: var(--color-settings-button);
+    box-shadow: var(--shadow-floating-button);
+    transform: translateX(-50%);
+    transition: transform var(--transition-fast);
+
+    &:hover {
+      transform: translateX(-50%) scale(1.15);
+    }
+  }
+
+  .settings-icon {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (min-width: 700px) {
+  .app {
+    --tile-size: min(
+      370px,
+      calc((100vw - (2 * var(--page-x-padding)) - var(--tile-gap)) / 2)
+    );
+  }
+
+  .app .tiles-grid.thirds {
+    grid-template-columns: repeat(2, var(--tile-size));
+  }
+}
+
+@media (min-width: 620px) {
+  .app {
+    --tile-mosaic-size: min(
+      270px,
+      calc((100vw - (2 * var(--page-x-padding)) - var(--tile-mosaic-gap)) / 2)
+    );
+  }
+
+  .app .tiles-grid.mosaic {
+    grid-template-columns: repeat(2, var(--tile-mosaic-size));
+  }
+}
+
+@media (min-width: 1270px) {
+  .app {
+    --tile-size: 370px;
+    --tile-mosaic-size: 270px;
+  }
+
+  .app .tiles-grid.thirds {
+    grid-template-columns: repeat(3, var(--tile-size));
+  }
+
+  .app .tiles-grid.mosaic {
+    grid-template-columns: repeat(4, var(--tile-mosaic-size));
+  }
+}

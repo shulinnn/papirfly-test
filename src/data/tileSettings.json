@@ -1,0 +1,50 @@
+{
+  "display": "thirds",
+  "text": {
+    "title": "Get Inspired",
+    "subtitle": "Extra Text"
+  },
+  "other": {
+    "loadAll": true,
+    "tilesVisible": 20
+  },
+  "tiles": [
+    {
+      "id": "styles",
+      "title": "Styles",
+      "link": "www.brandmaster.com",
+      "imageKey": "styles",
+      "variant": "highlight"
+    },
+    {
+      "id": "print-templates",
+      "title": "Print Templates",
+      "link": "www.brandmaster.com",
+      "imageKey": "printTemplates"
+    },
+    {
+      "id": "colors",
+      "title": "Colors",
+      "link": "www.brandmaster.com",
+      "imageKey": "colors"
+    },
+    {
+      "id": "photos",
+      "title": "Photos",
+      "link": "www.brandmaster.com",
+      "imageKey": "photos"
+    },
+    {
+      "id": "videos",
+      "title": "Videos",
+      "link": "Enter URL",
+      "imageKey": "videos"
+    },
+    {
+      "id": "shop",
+      "title": "Shop",
+      "link": "Enter URL",
+      "imageKey": "shop"
+    }
+  ]
+}
