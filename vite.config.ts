@@ -7,6 +7,7 @@ import type { Plugin } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss(), tileSettingsApiMock()],
+  base: '/papirfly-test/',
 })
 
 function tileSettingsApiMock(): Plugin {
